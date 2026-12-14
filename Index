@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA | Smart Payment Follow-ups</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: #ffffff;
+    }
+
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: bold;
+      color: #d6b66b;
+      letter-spacing: 2px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 90px 20px;
+    }
+
+    .hero h1 {
+      font-size: 43px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: #d6b66b;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 15px 30px;
+      background: #d6b66b;
+      color: #101827;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .features {
+      padding: 35px 8% 70px;
+      text-align: center;
+    }
+
+    .feature {
+      background: #1c293a;
+      padding: 25px;
+      margin: 15px auto;
+      max-width: 420px;
+      border-radius: 12px;
+    }
+
+    .feature p {
+      color: #cbd5e1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">VELORA</div>
+    <div>Smart Payments</div>
+  </header>
+
+  <section class="hero">
+    <h1>Get Paid.<br><span>Stay in Control.</span></h1>
+    <p>
+      Manage your invoices, track pending payments
+      and create smarter payment reminders.
+    </p>
+    <a href="#features" class="btn">Explore VELORA</a>
+  </section>
+
+  <section class="features" id="features">
+    <h2>Everything in one place</h2>
+
+    <div class="feature">
+      <h3>📋 Invoice Tracking</h3>
+      <p>Keep your payment records organised.</p>
+    </div>
+
+    <div class="feature">
+      <h3>🔔 Smart Reminders</h3>
+      <p>Create polite reminders for pending payments.</p>
+    </div>
+
+    <div class="feature">
+      <h3>📊 Payment Overview</h3>
+      <p>See what is paid, pending and overdue.</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 VELORA. All rights reserved.
+  </footer>
+
+</body>
+</html>
